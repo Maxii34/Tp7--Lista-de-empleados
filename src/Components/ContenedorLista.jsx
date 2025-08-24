@@ -3,7 +3,7 @@ import CardsEmpleados from "./CardsEmpleados";
 
 const ContenedorLista = ({ empleados }) => {
   return (
-    <ListGroup className="mt-5">
+    <ListGroup className="mt-4">
       {empleados.map((empleados, indice) => (
         <CardsEmpleados key={indice} empleados={empleados} />
       ))}
