@@ -1,9 +1,14 @@
+import { ListGroup } from "react-bootstrap";
+import CardsEmpleados from "./CardsEmpleados";
 
-const ContenedorLista = () => {
+
+const ContenedorLista = ({empleados}) => {
     return (
-        <div>
+        <ListGroup className="mt-5">
+            {empleados.map((empleado, indice)=> <CardsEmpleados key={indice} />)
+            }
             
-        </div>
+        </ListGroup>
     );
 };
 

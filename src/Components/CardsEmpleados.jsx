@@ -1,5 +1,5 @@
 
-const CardsEmpleados = ({ nombreEmpleados }) => {
+const CardsEmpleados = () => {
   return (
     <>
       <div className="card p-2 mb-2">
@@ -12,9 +12,8 @@ const CardsEmpleados = ({ nombreEmpleados }) => {
                 style={{ width: "90px", height: "90px", objectFit: "cover" }}
               />
             </div>
-
             <div className="py-1 mx-2 w-100">
-              <h6 className="mx-1">Nombre:{nombreEmpleados}</h6>
+              <h6 className="mx-1"></h6>
             </div>
           </div>
       </div>
