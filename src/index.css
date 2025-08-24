@@ -11,3 +11,19 @@ main{
 .img-css{
     border: 1px solid;
 }
+
+.empleado-card {
+  display: flex;
+max-width: 390px;}
+
+.empleado-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%; /* lo mismo que rounded-circle */
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.empleado-nombre {
+  margin: 0; /* quita espacios innecesarios */
+}
